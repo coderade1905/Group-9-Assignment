@@ -1,4 +1,4 @@
-# Data
+
 # Data Collection Notes
 
 We set up our survey on Google Forms using a 1-to-5 Likert scale and shared it with undergraduate Information Systems students at AAU.
