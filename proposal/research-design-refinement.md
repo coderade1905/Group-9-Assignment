@@ -24,7 +24,7 @@ The first question of the questionnaire checks these conditions.
 ## 4. Procedure
 
 1. The questionnaire is first pilot-tested with a small group of students and revised where needed (see `pilot-study/`).
-2. The final Google Form is shared with eligible students on Telegram from 8 December 2026 to 10 December 2026.
+2. The final Google Form is shared with eligible students on Telegram. Data collection closed on 11 December 2026 with 50 responses.
 3. Responses are exported to Excel, cleaned, and anonymized before any analysis is done.
 
 ## 5. Ethical considerations
