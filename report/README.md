@@ -181,3 +181,5 @@ See [../references/README.md](../references/README.md) for the full APA 7th edit
 ## AI Usage Declaration
 
 AI tools were used as a supporting aid to assist with Python statistical/charting scripts, structural formatting, and language editing. All research design, data collection ($N = 50$), and final review and verification of all statistical results and interpretations were performed by Group 9 members.
+
+**Verification of Outputs:** All statistical outputs were verified by executing `analysis/run_analysis.py` and `analysis/generate_charts.py` directly on `data/cleaned_survey_data.xlsx`, cross-checking reported values against `analysis/results.json` and `analysis/tables/*.csv`, confirming OLS regression diagnostics (Durbin-Watson, Jarque-Bera, Breusch-Pagan, and VIF), and manually reviewing all tables, charts, and written interpretations.

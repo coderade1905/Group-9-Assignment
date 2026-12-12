@@ -36,3 +36,8 @@ AI tools were used in a supporting role during this project to assist with:
 - Structuring, formatting, and editing repository documentation (`README.md`, `meeting-notes/`, `report/`, and `presentation/`).
 
 All research design, questionnaire administration, pilot testing, data collection ($N = 50$), and final verification of all statistical results, interpretations, and written content were carried out and approved by Group 9 members.
+
+**How Outputs Were Verified:**
+- Re-ran `analysis/run_analysis.py` and `analysis/generate_charts.py` directly against `data/cleaned_survey_data.xlsx` and cross-checked all reported numbers against `analysis/results.json` and `analysis/tables/*.csv`.
+- Checked statistical validity using scale reliability (Cronbach's $\alpha$), non-parametric Spearman correlations alongside Pearson's $r$, and OLS assumption diagnostics (Durbin-Watson, Jarque-Bera, Breusch-Pagan, and VIF).
+- Manually reviewed all generated charts, tables, and written sections against the approved proposal and final dataset.
