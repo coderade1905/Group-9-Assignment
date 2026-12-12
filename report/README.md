@@ -175,3 +175,9 @@ Undergraduate Information Systems students at AAU rated the portal's information
 ## References
 
 See [../references/README.md](../references/README.md) for the full APA 7th edition reference list.
+
+---
+
+## AI Usage Declaration
+
+AI tools were used as a supporting aid to assist with Python statistical/charting scripts, structural formatting, and language editing. All research design, data collection ($N = 50$), and final review and verification of all statistical results and interpretations were performed by Group 9 members.

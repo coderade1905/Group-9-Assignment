@@ -28,3 +28,11 @@ python3 analysis/generate_charts.py
 ```
 
 Outputs are saved to `analysis/results.json`, `analysis/tables/`, and `analysis/charts/`.
+
+## AI Usage Declaration
+
+AI tools were used in a supporting role during this project to assist with:
+- Writing and debugging the Python scripts for statistical analysis and chart generation (`analysis/`).
+- Structuring, formatting, and editing repository documentation (`README.md`, `meeting-notes/`, `report/`, and `presentation/`).
+
+All research design, questionnaire administration, pilot testing, data collection ($N = 50$), and final verification of all statistical results, interpretations, and written content were carried out and approved by Group 9 members.
