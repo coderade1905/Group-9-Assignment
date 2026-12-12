@@ -1,0 +1,6 @@
+Predictor,Code,Pearson_r,Pearson_t,Pearson_p,Spearman_rho,Spearman_p
+Reliability,REL,0.6877,6.563,<0.0001,0.6817,<0.0001
+Clarity,CLA,0.6248,5.544,<0.0001,0.6079,<0.0001
+Relevance,REV,0.656,6.022,<0.0001,0.6625,<0.0001
+Timeliness,TIM,0.7848,8.7724,<0.0001,0.804,<0.0001
+Overall Information Quality,IQ,0.792,8.9888,<0.0001,0.7966,<0.0001

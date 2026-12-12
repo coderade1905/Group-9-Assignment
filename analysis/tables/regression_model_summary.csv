@@ -1,0 +1,3 @@
+Model,N,R,R2,Adj_R2,SEE,F,df1,df2,F_p,Durbin_Watson,Jarque_Bera_p,Breusch_Pagan_p
+Simple (IQ -> TRU),50,0.792,0.6273,0.6196,0.6437,80.7984,1,48,<0.0001,2.0023,0.2721,0.3443
+Multiple (4 Dimensions -> TRU),50,0.8191,0.6709,0.6416,0.6248,22.9306,4,45,<0.0001,1.971,0.1335,0.2375
