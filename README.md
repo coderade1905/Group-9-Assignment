@@ -18,6 +18,13 @@ This repository holds the proposal, survey instrument, pilot notes, anonymized d
 | [`presentation/`](presentation/README.md) | Final presentation slide deck (`slides.pptx`) using the generated charts. |
 | [`report/`](report/README.md) | Final written research report. |
 
+## Software & Datasets Used
+
+- **Survey & Data Preparation:** Google Forms (questionnaire delivery) and Excel (`.xlsx` export, cleaning, and anonymization).
+- **Analysis & Visualization:** Python 3 — standard library only (`csv`, `json`, `math`, `zipfile`, `xml.etree.ElementTree`) in `analysis/run_analysis.py`, and **Pillow** (`PIL`) in `analysis/generate_charts.py`.
+- **Primary Dataset:** [`data/cleaned_survey_data.xlsx`](data/cleaned_survey_data.xlsx) — Anonymized dataset of $N = 50$ valid responses from undergraduate Information Systems students at Addis Ababa University (`1–5` Likert ratings across 20 items and 3 demographic/usage fields).
+- **Derived Outputs:** [`analysis/results.json`](analysis/results.json) and 8 CSV summary tables in [`analysis/tables/`](analysis/tables/).
+
 ## Reproducing the Analysis
 
 The analysis scripts use Python 3 (standard library for `run_analysis.py`):
