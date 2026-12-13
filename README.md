@@ -4,6 +4,16 @@
 
 This repository holds the proposal, survey instrument, pilot notes, anonymized dataset, statistical analysis, meeting notes, presentation slides, and final report for our Group 9 research project with undergraduate Information Systems students at Addis Ababa University ($N = 50$).
 
+## Group Members & Roles
+
+| Member | Role & Contributions |
+| --- | --- |
+| **Filmon Tetemke** | **References & Final Report (`references/`, `report/`):** Completed `references/README.md` with APA 7th edition citations and `report/README.md` covering the full write-up from Introduction through Conclusion & Recommendations based on the proposal, pilot study, dataset, and analysis; also generated the formatted A4 double-spaced Times New Roman PDF (`report/Final_Report.pdf`, 11 pages main body + references & appendices) ready for submission. |
+| **Kaleab Belayhun** | **GitHub Management & Documentation (`README.md`, `meeting-notes/`, `presentation/`):** Initialized and maintained the GitHub repository structure, tracked team meeting notes, created the final presentation slides (`presentation/slides.pptx`), and documented software, datasets, and the AI usage declaration. |
+| **Mayaye Seifu** | **Survey Administration, Pilot Study & Data (`pilot-study/`, `data/`):** Designed and administered the Google Forms survey, conducted the 9-participant pilot study and refined the reliability item, collected 50 undergraduate IS responses, and cleaned/anonymized the dataset. |
+| **Merian Wonde** | **Research Design & Instruments (`proposal/`, `instruments/`):** Uploaded the approved proposal and wrote the research design refinement (participant criteria, sampling strategy, procedure, ethics, and analysis plan), updating it after data collection; wrote the instrument description (questionnaire structure, item sources, pilot revisions, and APA references), uploaded the final questionnaire, and wrote the READMEs for `proposal/` and `instruments/`. |
+| **Yosen Girma** | **Statistical Analysis & Visualization (`analysis/`):** Performed the statistical analysis on the 50 survey responses (descriptive statistics, Cronbach's alpha, correlation, and simple/multiple linear regression with assumption checks), generated the report charts, and documented the results and summary tables. |
+
 ## Repository Structure
 
 | Folder | Contents |
